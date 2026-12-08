@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -13,7 +14,7 @@ export default function Header() {
     <header className="header">
       <div className="container header-inner">
         <Link href="/" className="logo" onClick={() => setOpen(false)}>
-          {site.name}
+          <Image src="/logo.png" alt={site.name} width={640} height={585} priority className="logo-img" />
         </Link>
         <button
           className="menu-toggle"

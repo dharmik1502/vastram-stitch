@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
@@ -6,7 +7,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer-inner">
         <div>
-          <p className="logo">{site.name}</p>
+          <Image src="/logo.png" alt={site.name} width={640} height={585} className="footer-logo" />
           <p className="muted">{site.tagline}</p>
           <p className="muted">App Development | Web Development | Digital Solutions</p>
         </div>
